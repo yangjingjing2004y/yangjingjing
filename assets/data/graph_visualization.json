@@ -1,0 +1,602 @@
+{
+  "nodes": [
+    {
+      "id": "course_001",
+      "label": "马克思主义基本原理",
+      "type": "课程",
+      "properties": {
+        "type": "必修课",
+        "description": "高校思政必修课"
+      }
+    },
+    {
+      "id": "course_002",
+      "label": "毛泽东思想和中国特色社会主义理论体系概论",
+      "type": "课程",
+      "properties": {
+        "type": "必修课",
+        "description": "高校思政必修课"
+      }
+    },
+    {
+      "id": "course_003",
+      "label": "思想道德与法治",
+      "type": "课程",
+      "properties": {
+        "type": "必修课",
+        "description": "高校思政必修课"
+      }
+    },
+    {
+      "id": "course_004",
+      "label": "中国近现代史纲要",
+      "type": "课程",
+      "properties": {
+        "type": "必修课",
+        "description": "高校思政必修课"
+      }
+    },
+    {
+      "id": "course_005",
+      "label": "形势与政策",
+      "type": "课程",
+      "properties": {
+        "type": "必修课",
+        "description": "高校思政必修课"
+      }
+    },
+    {
+      "id": "course_006",
+      "label": "习近平新时代中国特色社会主义思想概论",
+      "type": "课程",
+      "properties": {
+        "type": "必修课",
+        "description": "高校思政必修课"
+      }
+    },
+    {
+      "id": "obj_001",
+      "label": "知识目标",
+      "type": "教学目标",
+      "properties": {
+        "name": "知识目标",
+        "description": "掌握思政理论知识"
+      }
+    },
+    {
+      "id": "obj_002",
+      "label": "能力目标",
+      "type": "教学目标",
+      "properties": {
+        "name": "能力目标",
+        "description": "提升思辨与实践能力"
+      }
+    },
+    {
+      "id": "obj_003",
+      "label": "价值目标",
+      "type": "教学目标",
+      "properties": {
+        "name": "价值目标",
+        "description": "树立正确三观"
+      }
+    },
+    {
+      "id": "obj_004",
+      "label": "政治认同",
+      "type": "教学目标",
+      "properties": {
+        "name": "政治认同",
+        "description": "增强政治认同感"
+      }
+    },
+    {
+      "id": "obj_005",
+      "label": "家国情怀",
+      "type": "教学目标",
+      "properties": {
+        "name": "家国情怀",
+        "description": "培养家国情怀"
+      }
+    },
+    {
+      "id": "obj_006",
+      "label": "社会责任",
+      "type": "教学目标",
+      "properties": {
+        "name": "社会责任",
+        "description": "强化责任担当"
+      }
+    },
+    {
+      "id": "method_001",
+      "label": "案例教学法",
+      "type": "教学方法",
+      "properties": {
+        "name": "案例教学法",
+        "description": "通过案例进行教学"
+      }
+    },
+    {
+      "id": "method_002",
+      "label": "情境教学法",
+      "type": "教学方法",
+      "properties": {
+        "name": "情境教学法",
+        "description": "创设情境进行教学"
+      }
+    },
+    {
+      "id": "method_003",
+      "label": "项目式教学法",
+      "type": "教学方法",
+      "properties": {
+        "name": "项目式教学法",
+        "description": "通过项目实践学习"
+      }
+    },
+    {
+      "id": "method_004",
+      "label": "讨论式教学法",
+      "type": "教学方法",
+      "properties": {
+        "name": "讨论式教学法",
+        "description": "引导学生讨论交流"
+      }
+    },
+    {
+      "id": "method_005",
+      "label": "讲授法",
+      "type": "教学方法",
+      "properties": {
+        "name": "讲授法",
+        "description": "教师系统讲解"
+      }
+    },
+    {
+      "id": "major_001",
+      "label": "计算机科学与技术",
+      "type": "专业",
+      "properties": {
+        "name": "计算机科学与技术",
+        "category": "工科"
+      }
+    },
+    {
+      "id": "major_002",
+      "label": "航空航天工程",
+      "type": "专业",
+      "properties": {
+        "name": "航空航天工程",
+        "category": "工科"
+      }
+    },
+    {
+      "id": "major_003",
+      "label": "环境科学与工程",
+      "type": "专业",
+      "properties": {
+        "name": "环境科学与工程",
+        "category": "工科"
+      }
+    },
+    {
+      "id": "major_004",
+      "label": "电子信息工程",
+      "type": "专业",
+      "properties": {
+        "name": "电子信息工程",
+        "category": "工科"
+      }
+    },
+    {
+      "id": "major_005",
+      "label": "经济管理",
+      "type": "专业",
+      "properties": {
+        "name": "经济管理",
+        "category": "文科"
+      }
+    },
+    {
+      "id": "major_006",
+      "label": "汉语言文学",
+      "type": "专业",
+      "properties": {
+        "name": "汉语言文学",
+        "category": "文科"
+      }
+    },
+    {
+      "id": "case_001",
+      "label": "华为鸿蒙系统：自主创新的家国情怀",
+      "type": "教学案例",
+      "properties": {
+        "course": "计算机专业思政",
+        "major": "计算机科学与技术",
+        "grade": "本科二年级",
+        "difficulty": "中等",
+        "duration": "50分钟"
+      }
+    },
+    {
+      "id": "case_002",
+      "label": "中国航天工程：星辰大海的航天梦",
+      "type": "教学案例",
+      "properties": {
+        "course": "工程类专业思政",
+        "major": "航空航天工程",
+        "grade": "本科三年级",
+        "difficulty": "中等",
+        "duration": "50分钟"
+      }
+    },
+    {
+      "id": "case_003",
+      "label": "脱贫攻坚战：人民至上的生动实践",
+      "type": "教学案例",
+      "properties": {
+        "course": "思政公共课",
+        "major": "通用",
+        "grade": "本科一年级",
+        "difficulty": "简单",
+        "duration": "50分钟"
+      }
+    },
+    {
+      "id": "case_004",
+      "label": "绿水青山就是金山银山",
+      "type": "教学案例",
+      "properties": {
+        "course": "环境科学专业思政",
+        "major": "环境科学与工程",
+        "grade": "本科二年级",
+        "difficulty": "中等",
+        "duration": "50分钟"
+      }
+    },
+    {
+      "id": "policy_001",
+      "label": "关于深化新时代学校思想政治理论课改革创新的若干意见",
+      "type": "政策文件",
+      "properties": {
+        "source": "教育部",
+        "date": "2024-03-15",
+        "type": "政策文件"
+      }
+    },
+    {
+      "id": "policy_002",
+      "label": "新时代高校思想政治理论课教学工作基本要求",
+      "type": "政策文件",
+      "properties": {
+        "source": "教育部",
+        "date": "2024-02-20",
+        "type": "政策文件"
+      }
+    },
+    {
+      "id": "topic_001",
+      "label": "中国式现代化",
+      "type": "时政热点",
+      "properties": {
+        "date": "2024-03-01",
+        "source": "新华网",
+        "relevance": "高"
+      }
+    },
+    {
+      "id": "topic_002",
+      "label": "新质生产力",
+      "type": "时政热点",
+      "properties": {
+        "date": "2024-02-28",
+        "source": "人民日报",
+        "relevance": "高"
+      }
+    },
+    {
+      "id": "topic_003",
+      "label": "数字中国建设",
+      "type": "时政热点",
+      "properties": {
+        "date": "2024-03-05",
+        "source": "人民网",
+        "relevance": "中"
+      }
+    },
+    {
+      "id": "concept_001",
+      "label": "立德树人",
+      "type": "核心理念",
+      "properties": {
+        "name": "立德树人",
+        "category": "根本任务"
+      }
+    },
+    {
+      "id": "concept_002",
+      "label": "人民至上",
+      "type": "核心理念",
+      "properties": {
+        "name": "人民至上",
+        "category": "发展思想"
+      }
+    },
+    {
+      "id": "concept_003",
+      "label": "新发展理念",
+      "type": "核心理念",
+      "properties": {
+        "name": "新发展理念",
+        "category": "发展理念"
+      }
+    },
+    {
+      "id": "concept_004",
+      "label": "中国式现代化",
+      "type": "核心理念",
+      "properties": {
+        "name": "中国式现代化",
+        "category": "发展目标"
+      }
+    },
+    {
+      "id": "concept_005",
+      "label": "高质量发展",
+      "type": "核心理念",
+      "properties": {
+        "name": "高质量发展",
+        "category": "发展要求"
+      }
+    },
+    {
+      "id": "concept_006",
+      "label": "生态文明",
+      "type": "核心理念",
+      "properties": {
+        "name": "生态文明",
+        "category": "发展理念"
+      }
+    },
+    {
+      "id": "concept_007",
+      "label": "科技创新",
+      "type": "核心理念",
+      "properties": {
+        "name": "科技创新",
+        "category": "发展动力"
+      }
+    },
+    {
+      "id": "concept_008",
+      "label": "自主创新",
+      "type": "核心理念",
+      "properties": {
+        "name": "自主创新",
+        "category": "发展战略"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "course_001",
+      "target": "obj_001",
+      "label": "包含",
+      "properties": {}
+    },
+    {
+      "source": "course_001",
+      "target": "obj_002",
+      "label": "包含",
+      "properties": {}
+    },
+    {
+      "source": "course_001",
+      "target": "obj_003",
+      "label": "包含",
+      "properties": {}
+    },
+    {
+      "source": "course_001",
+      "target": "obj_004",
+      "label": "包含",
+      "properties": {}
+    },
+    {
+      "source": "major_001",
+      "target": "course_001",
+      "label": "适配",
+      "properties": {}
+    },
+    {
+      "source": "major_002",
+      "target": "course_001",
+      "label": "适配",
+      "properties": {}
+    },
+    {
+      "source": "major_003",
+      "target": "course_001",
+      "label": "适配",
+      "properties": {}
+    },
+    {
+      "source": "major_001",
+      "target": "course_002",
+      "label": "适配",
+      "properties": {}
+    },
+    {
+      "source": "case_001",
+      "target": "major_001",
+      "label": "适用于",
+      "properties": {}
+    },
+    {
+      "source": "case_002",
+      "target": "major_002",
+      "label": "适用于",
+      "properties": {}
+    },
+    {
+      "source": "case_004",
+      "target": "major_003",
+      "label": "适用于",
+      "properties": {}
+    },
+    {
+      "source": "case_001",
+      "target": "method_001",
+      "label": "使用",
+      "properties": {}
+    },
+    {
+      "source": "case_002",
+      "target": "method_001",
+      "label": "使用",
+      "properties": {}
+    },
+    {
+      "source": "case_003",
+      "target": "method_001",
+      "label": "使用",
+      "properties": {}
+    },
+    {
+      "source": "case_001",
+      "target": "method_004",
+      "label": "使用",
+      "properties": {}
+    },
+    {
+      "source": "case_002",
+      "target": "method_004",
+      "label": "使用",
+      "properties": {}
+    },
+    {
+      "source": "case_001",
+      "target": "concept_008",
+      "label": "体现",
+      "properties": {}
+    },
+    {
+      "source": "case_001",
+      "target": "concept_007",
+      "label": "体现",
+      "properties": {}
+    },
+    {
+      "source": "case_002",
+      "target": "concept_005",
+      "label": "体现",
+      "properties": {}
+    },
+    {
+      "source": "case_003",
+      "target": "concept_002",
+      "label": "体现",
+      "properties": {}
+    },
+    {
+      "source": "case_004",
+      "target": "concept_006",
+      "label": "体现",
+      "properties": {}
+    },
+    {
+      "source": "policy_001",
+      "target": "course_001",
+      "label": "指导",
+      "properties": {}
+    },
+    {
+      "source": "policy_001",
+      "target": "course_002",
+      "label": "指导",
+      "properties": {}
+    },
+    {
+      "source": "policy_001",
+      "target": "course_003",
+      "label": "指导",
+      "properties": {}
+    },
+    {
+      "source": "policy_002",
+      "target": "course_001",
+      "label": "规范",
+      "properties": {}
+    },
+    {
+      "source": "topic_001",
+      "target": "concept_004",
+      "label": "阐述",
+      "properties": {}
+    },
+    {
+      "source": "topic_002",
+      "target": "concept_005",
+      "label": "体现",
+      "properties": {}
+    },
+    {
+      "source": "topic_002",
+      "target": "concept_007",
+      "label": "强调",
+      "properties": {}
+    },
+    {
+      "source": "topic_003",
+      "target": "concept_007",
+      "label": "推进",
+      "properties": {}
+    },
+    {
+      "source": "concept_001",
+      "target": "obj_003",
+      "label": "支撑",
+      "properties": {}
+    },
+    {
+      "source": "concept_002",
+      "target": "obj_003",
+      "label": "支撑",
+      "properties": {}
+    },
+    {
+      "source": "concept_005",
+      "target": "obj_003",
+      "label": "支撑",
+      "properties": {}
+    }
+  ],
+  "statistics": {
+    "total_nodes": 40,
+    "total_relationships": 32,
+    "node_types": {
+      "课程": 6,
+      "教学目标": 6,
+      "教学方法": 5,
+      "专业": 6,
+      "教学案例": 4,
+      "政策文件": 2,
+      "时政热点": 3,
+      "核心理念": 8
+    },
+    "relation_types": {
+      "包含": 4,
+      "适配": 4,
+      "适用于": 3,
+      "使用": 5,
+      "体现": 6,
+      "指导": 3,
+      "规范": 1,
+      "阐述": 1,
+      "强调": 1,
+      "推进": 1,
+      "支撑": 3
+    }
+  }
+}
